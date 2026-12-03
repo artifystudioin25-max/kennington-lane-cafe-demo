@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kennington Lane Cafe — British Breakfast &amp; Lunch in Kennington, London</title>
+<meta name="description" content="Low-key neighbourhood cafe in Kennington for British classics — full English breakfast, fish and chips on Fridays, Sunday roasts and breakfast. 383 Kennington Lane, London SE11.">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        cream: '#faf3e7',
+        parchment: '#f1e6d0',
+        terra: '#b4552d',
+        terradeep: '#8f3f20',
+        sage: '#5c6b4f',
+        ink: '#2e2620',
+        warm: '#fffaf0'
+      },
+      fontFamily: {
+        serif: ['Fraunces', 'Georgia', 'serif'],
+        sans: ['"Nunito Sans"', 'system-ui', 'sans-serif']
+      }
+    }
+  }
+}
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { background: #faf3e7; }
+</style>
+</head>
+<body class="font-sans text-ink antialiased overflow-x-hidden">
+
+<!-- Nav -->
+<header class="bg-warm sticky top-0 z-50 shadow-sm border-b border-ink/10">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
+    <a href="#top" class="font-serif text-xl sm:text-2xl font-semibold text-terra min-h-[44px] flex items-center">Kennington Lane Cafe</a>
+    <nav class="hidden md:flex items-center gap-8 text-sm font-bold tracking-wide">
+      <a href="#menu" class="hover:text-terra transition min-h-[44px] flex items-center">Menu</a>
+      <a href="#reviews" class="hover:text-terra transition min-h-[44px] flex items-center">Reviews</a>
+      <a href="#visit" class="hover:text-terra transition min-h-[44px] flex items-center">Visit Us</a>
+      <a href="tel:+442077355853" class="bg-terra hover:bg-terradeep text-white px-5 py-2.5 rounded-full transition min-h-[44px] flex items-center">Call Us</a>
+    </nav>
+    <button id="menuBtn" class="md:hidden min-h-[44px] min-w-[44px] flex items-center justify-center" aria-label="Open menu" aria-expanded="false">
+      <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <nav id="mobileMenu" class="hidden md:hidden bg-warm border-t border-ink/10 px-4 pb-4 text-sm font-bold">
+    <a href="#menu" class="block py-3 border-b border-ink/10 min-h-[44px] flex items-center">Menu</a>
+    <a href="#reviews" class="block py-3 border-b border-ink/10 min-h-[44px] flex items-center">Reviews</a>
+    <a href="#visit" class="block py-3 border-b border-ink/10 min-h-[44px] flex items-center">Visit Us</a>
+    <a href="tel:+442077355853" class="block py-3 text-terra min-h-[44px] flex items-center">Call +44 20 7735 5853</a>
+  </nav>
+</header>
+
+<!-- Hero -->
+<section id="top" class="max-w-6xl mx-auto px-4 sm:px-6 pt-10 pb-14 sm:pt-16 sm:pb-20">
+  <div class="grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <p class="tracking-widest uppercase text-terra text-xs sm:text-sm font-bold mb-4">British Classics · Kennington, London</p>
+      <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl leading-tight font-semibold">A proper British breakfast, made like home.</h1>
+      <p class="mt-5 text-base sm:text-lg text-ink/75 leading-relaxed">A warm, low-key neighbourhood spot south of the Thames for full English breakfasts, fish and chips on Fridays, Sunday roasts and generous homemade plates — served by friendly staff who remember you.</p>
+      <div class="mt-8">
+        <a href="tel:+442077355853" class="inline-flex items-center justify-center bg-terra hover:bg-terradeep text-white font-bold px-8 py-3.5 rounded-full transition min-h-[48px] text-base">Call +44 20 7735 5853</a>
+      </div>
+      <div class="mt-6 flex items-center gap-2 text-sm">
+        <span class="text-terra tracking-wider" aria-label="Rated 4.9 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <span><strong>4.9</strong> · 13,180 Google reviews</span>
+      </div>
+    </div>
+    <div>
+      <img src="assets/hero.jpg" alt="Breakfast served at Kennington Lane Cafe" class="w-full h-auto rounded-3xl shadow-lg object-cover aspect-[4/3]">
+    </div>
+  </div>
+</section>
+
+<!-- Intro strip -->
+<section class="bg-parchment">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 grid sm:grid-cols-3 gap-6 text-center">
+    <div>
+      <p class="font-serif text-2xl text-terra">Homemade &amp; generous</p>
+      <p class="text-sm text-ink/70 mt-1">Reviewers call the portions really generous and the prices very affordable.</p>
+    </div>
+    <div>
+      <p class="font-serif text-2xl text-terra">Fish &amp; chips Fridays</p>
+      <p class="text-sm text-ink/70 mt-1">Every Friday — crispy, golden battered fish with perfectly seasoned chips.</p>
+    </div>
+    <div>
+      <p class="font-serif text-2xl text-terra">Open from 6:30am</p>
+      <p class="text-sm text-ink/70 mt-1">Breakfast from early morning on weekdays, through to a 5pm close on Sundays.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Menu -->
+<section id="menu" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
+  <div class="text-center mb-10">
+    <p class="tracking-widest uppercase text-terra text-xs font-bold mb-3">The Menu</p>
+    <h2 class="font-serif text-3xl sm:text-5xl font-semibold">British classics, done properly</h2>
+    <p class="text-ink/70 mt-4 max-w-xl mx-auto">Low-key venue for British classics including fish and chips and roasts, global dishes and breakfast.</p>
+  </div>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <article class="bg-warm rounded-2xl p-6 shadow-sm border border-ink/5">
+      <h3 class="font-serif text-2xl font-semibold">Full English Breakfast</h3>
+      <p class="text-sm text-ink/70 mt-2 leading-relaxed">The house classic — reviewers call it the best English breakfast they have had.</p>
+    </article>
+    <article class="bg-warm rounded-2xl p-6 shadow-sm border border-ink/5">
+      <h3 class="font-serif text-2xl font-semibold">Fish &amp; Chips</h3>
+      <p class="text-sm text-ink/70 mt-2 leading-relaxed">Every Friday — crispy, golden battered fish with perfectly seasoned chips.</p>
+    </article>
+    <article class="bg-warm rounded-2xl p-6 shadow-sm border border-ink/5">
+      <h3 class="font-serif text-2xl font-semibold">Sunday Roast</h3>
+      <p class="text-sm text-ink/70 mt-2 leading-relaxed">British classic, part of the regular menu.</p>
+    </article>
+    <article class="bg-warm rounded-2xl p-6 shadow-sm border border-ink/5">
+      <h3 class="font-serif text-2xl font-semibold">Turkish Breakfast Plate</h3>
+      <p class="text-sm text-ink/70 mt-2 leading-relaxed">Eggs, grilled halloumi, sucuk, olives, tomato and cheese.</p>
+    </article>
+    <article class="bg-warm rounded-2xl p-6 shadow-sm border border-ink/5">
+      <h3 class="font-serif text-2xl font-semibold">Grilled Panini &amp; Chips</h3>
+      <p class="text-sm text-ink/70 mt-2 leading-relaxed">Toasted panini with salad and chips.</p>
+    </article>
+    <article class="bg-warm rounded-2xl p-6 shadow-sm border border-ink/5">
+      <h3 class="font-serif text-2xl font-semibold">Jam Shortbread</h3>
+      <p class="text-sm text-ink/70 mt-2 leading-relaxed">Called out by name in a Google review.</p>
+    </article>
+  </div>
+  <p class="text-sm text-ink/60 mt-8 text-center">Ask in the cafe about today&rsquo;s specials. Questions? Call <a href="tel:+442077355853" class="underline font-semibold">+44 20 7735 5853</a> or use the contact form on our website.</p>
+
+  <!-- Gallery -->
+  <div class="mt-14">
+    <h3 class="font-serif text-2xl font-semibold text-center mb-6">From the cafe</h3>
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+      <img src="assets/gallery-1.jpg" alt="Food served at Kennington Lane Cafe" class="w-full h-44 sm:h-52 object-cover rounded-2xl shadow-sm" loading="lazy">
+      <img src="assets/gallery-2.jpg" alt="Food served at Kennington Lane Cafe" class="w-full h-44 sm:h-52 object-cover rounded-2xl shadow-sm" loading="lazy">
+      <img src="assets/gallery-3.jpg" alt="Food served at Kennington Lane Cafe" class="w-full h-44 sm:h-52 object-cover rounded-2xl shadow-sm" loading="lazy">
+      <img src="assets/gallery-4.jpg" alt="Food served at Kennington Lane Cafe" class="w-full h-44 sm:h-52 object-cover rounded-2xl shadow-sm" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- Reviews -->
+<section id="reviews" class="bg-terra text-white">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
+    <div class="text-center mb-10">
+      <p class="tracking-widest uppercase text-white/70 text-xs font-bold mb-3">What Guests Say</p>
+      <h2 class="font-serif text-3xl sm:text-5xl font-semibold">4.9 from 13,180 Google reviews</h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <figure class="bg-white/10 rounded-2xl p-6 flex flex-col">
+        <span class="tracking-wider" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <blockquote class="font-serif text-lg leading-relaxed mt-3 flex-1">&ldquo;The food was delicious, and it was an authentic British brunch. The meat quality is particularly good, including bacon and sausages. This was my first meal in London, and it left a very deep and wonderful impression! Highly recommended!&rdquo;</blockquote>
+        <figcaption class="mt-4 text-sm text-white/75">&mdash; Xuqing Li, Google review</figcaption>
+      </figure>
+      <figure class="bg-white/10 rounded-2xl p-6 flex flex-col">
+        <span class="tracking-wider" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <blockquote class="font-serif text-lg leading-relaxed mt-3 flex-1">&ldquo;My experience was absolutely amazing! The price is very affordable, and the portions are really generous. Everything was delicious as well. The service also deserves a special mention. I&rsquo;m Brazilian, and the waitress was incredibly friendly and attentive. She even spoke to us in Portuguese!&rdquo;</blockquote>
+        <figcaption class="mt-4 text-sm text-white/75">&mdash; Sabrina Cristina, Google review</figcaption>
+      </figure>
+      <figure class="bg-white/10 rounded-2xl p-6 flex flex-col">
+        <span class="tracking-wider" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <blockquote class="font-serif text-lg leading-relaxed mt-3 flex-1">&ldquo;We had a wonderful breakfast here! The food was absolutely delicious, and Halil was incredibly kind, friendly and funny. The lady was lovely too and made us feel very welcome. Such a great little spot south of the Thames. Highly recommended!&rdquo;</blockquote>
+        <figcaption class="mt-4 text-sm text-white/75">&mdash; Sara Maligno, Google review</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- Visit Us -->
+<section id="visit" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
+  <div class="text-center mb-10">
+    <p class="tracking-widest uppercase text-terra text-xs font-bold mb-3">Visit Us</p>
+    <h2 class="font-serif text-3xl sm:text-5xl font-semibold">Pop in for breakfast</h2>
+  </div>
+  <div class="grid md:grid-cols-2 gap-10">
+    <div>
+      <address class="not-italic text-base leading-relaxed">383 Kennington Ln<br>London SE11 5QY, United Kingdom</address>
+      <p class="mt-4"><a href="tel:+442077355853" class="underline font-bold">+44 20 7735 5853</a></p>
+      <a href="https://www.google.com/maps/place/Kennington+Lane+Cafe/data=!4m7!3m6!1s0x487604ecfd357f97:0x1e61d2c5a9012320!8m2!3d51.4860873!4d-0.1210618!16s%2Fg%2F1v75rcqd!19sChIJl381_ewEdkgRICMBqcXSYR4?authuser=0&hl=en" target="_blank" rel="noopener" class="inline-flex items-center justify-center mt-6 bg-terra hover:bg-terradeep text-white font-bold px-6 py-3 rounded-full transition min-h-[48px]">Get Directions on Google Maps</a>
+      <p class="mt-6 text-sm text-ink/70">Have a question? Use the contact form on our website — <a class="underline" href="https://cafekenningtonlane.co.uk/contact-us/" target="_blank" rel="noopener">cafekenningtonlane.co.uk/contact-us</a>.</p>
+    </div>
+    <div>
+      <h3 class="font-serif text-2xl font-semibold mb-4">Opening hours</h3>
+      <table class="w-full text-left text-base">
+        <tbody>
+          <tr class="border-b border-ink/10"><th scope="row" class="py-3 pr-4 font-bold">Monday&ndash;Friday</th><td class="py-3">6:30am&ndash;3:30pm</td></tr>
+          <tr class="border-b border-ink/10"><th scope="row" class="py-3 pr-4 font-bold">Saturday</th><td class="py-3">8am&ndash;4pm</td></tr>
+          <tr><th scope="row" class="py-3 pr-4 font-bold">Sunday</th><td class="py-3">9am&ndash;5pm</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-ink text-cream/80">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 text-center sm:text-left">
+    <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-6">
+      <div>
+        <p class="font-serif text-2xl text-cream">Kennington Lane Cafe</p>
+        <address class="not-italic text-sm mt-2 leading-relaxed">383 Kennington Ln, London SE11 5QY<br><a href="tel:+442077355853" class="underline">+44 20 7735 5853</a></address>
+      </div>
+      <div class="text-sm leading-relaxed">
+        <p class="text-cream font-bold">Opening hours</p>
+        <p>Mon&ndash;Fri: 6:30am&ndash;3:30pm</p>
+        <p>Sat: 8am&ndash;4pm · Sun: 9am&ndash;5pm</p>
+      </div>
+    </div>
+    <p class="text-xs text-cream/50 mt-8 pt-6 border-t border-white/10">Demo website crafted by Artify Studio</p>
+  </div>
+</footer>
+
+<script>
+  var btn = document.getElementById('menuBtn');
+  var menu = document.getElementById('mobileMenu');
+  btn.addEventListener('click', function () {
+    var open = menu.classList.toggle('hidden');
+    btn.setAttribute('aria-expanded', String(!open));
+  });
+  menu.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () { menu.classList.add('hidden'); btn.setAttribute('aria-expanded', 'false'); });
+  });
+</script>
+</body>
+</html>
